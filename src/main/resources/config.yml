@@ -1,0 +1,17 @@
+# ARCTeams config
+
+# Maximum players in one team (including the owner)
+max-members: 10
+
+# How long an invite stays valid, in seconds
+invite-expire-seconds: 60
+
+# Cooldown between /team home uses, in seconds (0 = none)
+home-cooldown-seconds: 10
+
+# Friendly fire for newly created teams (true = teammates can hurt each other)
+default-friendly-fire: false
+
+# Maximum number of team homes / team warps per team
+max-homes: 3
+max-warps: 5

@@ -1,0 +1,24 @@
+name: ARCTeams
+version: '${version}'
+main: dev.arcsmp.arcteams.ArcTeams
+api-version: '26.4'
+description: Simple teams for ARC SMP - create, invite, team chat, friendly fire and team homes.
+authors: [ARC SMP]
+
+commands:
+  team:
+    description: Manage your team.
+    usage: "/team help"
+    aliases: [t, teams]
+  teamchat:
+    description: Send a message to your team, or toggle team chat mode.
+    usage: "/tc [message]"
+    aliases: [tc]
+
+permissions:
+  arcteams.use:
+    description: Use team commands.
+    default: true
+  arcteams.admin:
+    description: Force-disband any team.
+    default: op
